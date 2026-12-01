@@ -1,0 +1,7 @@
+{
+  "Prog101": [],
+  "Math101": [],
+  "Math201": ["Math101"],
+  "DataStruct": ["Prog101"],
+  "Algo": ["DataStruct", "Math201"]
+}
